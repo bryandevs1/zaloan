@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bankGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" rx="24" fill="#dbeafe"/>
+  
+  <!-- Bank building icon -->
+  <g transform="translate(50, 80)">
+    <!-- Main building -->
+    <rect x="40" y="100" width="160" height="140" fill="#0369a1" stroke="#0c4a6e" stroke-width="3"/>
+    
+    <!-- Roof -->
+    <polygon points="100,100 40,160 200,160" fill="#0c4a6e"/>
+    <polygon points="100,100 120,130 80,130" fill="#ffffff" opacity="0.3"/>
+    
+    <!-- Columns -->
+    <rect x="60" y="130" width="15" height="110" fill="#0c4a6e"/>
+    <rect x="165" y="130" width="15" height="110" fill="#0c4a6e"/>
+    
+    <!-- Windows -->
+    <rect x="55" y="110" width="20" height="25" fill="#06b6d4"/>
+    <rect x="85" y="110" width="20" height="25" fill="#06b6d4"/>
+    <rect x="115" y="110" width="20" height="25" fill="#06b6d4"/>
+    <rect x="145" y="110" width="20" height="25" fill="#06b6d4"/>
+    
+    <rect x="55" y="145" width="20" height="25" fill="#06b6d4"/>
+    <rect x="85" y="145" width="20" height="25" fill="#06b6d4"/>
+    <rect x="115" y="145" width="20" height="25" fill="#06b6d4"/>
+    <rect x="145" y="145" width="20" height="25" fill="#06b6d4"/>
+    
+    <rect x="55" y="180" width="20" height="25" fill="#06b6d4"/>
+    <rect x="85" y="180" width="20" height="25" fill="#06b6d4"/>
+    <rect x="115" y="180" width="20" height="25" fill="#06b6d4"/>
+    <rect x="145" y="180" width="20" height="25" fill="#06b6d4"/>
+    
+    <!-- Door -->
+    <rect x="90" y="210" width="30" height="40" fill="#ca8a04" stroke="#92400e" stroke-width="2"/>
+    <circle cx="118" cy="230" r="3" fill="#92400e"/>
+    
+    <!-- Ground -->
+    <rect x="40" y="240" width="160" height="10" fill="#92400e"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="310" font-size="20" font-weight="bold" fill="#0c4a6e" text-anchor="middle" font-family="Arial, sans-serif">
+    Secure &
+  </text>
+  <text x="200" y="340" font-size="20" font-weight="bold" fill="#0c4a6e" text-anchor="middle" font-family="Arial, sans-serif">
+    Reliable
+  </text>
+</svg>

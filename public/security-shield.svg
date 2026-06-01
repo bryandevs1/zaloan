@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="securityGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e2ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fae8ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" rx="24" fill="url(#securityGrad)"/>
+  
+  <!-- Shield icon -->
+  <g transform="translate(130, 50)">
+    <!-- Main shield -->
+    <path d="M 70 30 L 30 50 L 30 120 Q 30 160 70 180 Q 110 160 110 120 L 110 50 Z" fill="#a855f7" stroke="#6b21a8" stroke-width="3"/>
+    
+    <!-- Inner shield highlight -->
+    <path d="M 70 40 L 45 55 L 45 115 Q 45 145 70 160 Q 95 145 95 115 L 95 55 Z" fill="#d8b4fe" opacity="0.4"/>
+    
+    <!-- Lock icon inside -->
+    <g transform="translate(70, 95)">
+      <!-- Lock body -->
+      <rect x="-15" y="0" width="30" height="30" rx="3" fill="#ffffff" stroke="#6b21a8" stroke-width="2"/>
+      <!-- Lock shackle -->
+      <path d="M -20 -5 Q -20 -20 0 -20 Q 20 -20 20 -5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- Check marks around -->
+  <g>
+    <circle cx="70" cy="280" r="20" fill="#10b981"/>
+    <text x="70" y="293" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">✓</text>
+    
+    <circle cx="150" cy="300" r="20" fill="#10b981"/>
+    <text x="150" y="313" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">✓</text>
+    
+    <circle cx="260" cy="290" r="20" fill="#10b981"/>
+    <text x="260" y="303" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">✓</text>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="360" font-size="18" font-weight="bold" fill="#6b21a8" text-anchor="middle" font-family="Arial, sans-serif">
+    Bank-Level Security
+  </text>
+</svg>

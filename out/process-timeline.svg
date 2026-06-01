@@ -1,0 +1,64 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="processGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" rx="24" fill="url(#processGrad)"/>
+  
+  <!-- Steps visualization -->
+  <g>
+    <!-- Step 1: Document -->
+    <g transform="translate(40, 80)">
+      <rect x="0" y="0" width="60" height="80" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+      <line x1="10" y1="15" x2="50" y2="15" stroke="#10b981" stroke-width="2"/>
+      <line x1="10" y1="30" x2="50" y2="30" stroke="#10b981" stroke-width="2"/>
+      <line x1="10" y1="45" x2="40" y2="45" stroke="#10b981" stroke-width="2"/>
+      <circle cx="30" cy="65" r="8" fill="#10b981"/>
+    </g>
+    
+    <!-- Arrow 1 -->
+    <path d="M 110 120 L 140 120" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="145,120 135,115 135,125" fill="#ffffff"/>
+    
+    <!-- Step 2: Check -->
+    <g transform="translate(160, 80)">
+      <circle cx="30" cy="40" r="30" fill="#ffffff"/>
+      <path d="M 18 40 L 28 50 L 42 30" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- Arrow 2 -->
+    <path d="M 230 120 L 260 120" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="265,120 255,115 255,125" fill="#ffffff"/>
+    
+    <!-- Step 3: Approve -->
+    <g transform="translate(280, 80)">
+      <rect x="0" y="0" width="60" height="80" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+      <text x="30" y="35" font-size="24" font-weight="bold" fill="#10b981" text-anchor="middle">✓</text>
+      <text x="30" y="65" font-size="12" font-weight="bold" fill="#10b981" text-anchor="middle">OK</text>
+    </g>
+    
+    <!-- Money flow arrow -->
+    <g transform="translate(50, 200)">
+      <text x="0" y="0" font-size="60" fill="#ffffff">💰</text>
+    </g>
+    
+    <!-- Arrow down -->
+    <path d="M 200 170 L 200 200" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="200,210 195,200 205,200" fill="#ffffff"/>
+    
+    <!-- Step 4: Funds -->
+    <g transform="translate(140, 220)">
+      <circle cx="60" cy="40" r="40" fill="#ffffff" opacity="0.2" stroke="#ffffff" stroke-width="2"/>
+      <text x="60" y="55" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">💳</text>
+    </g>
+  </g>
+  
+  <!-- Timeline text -->
+  <text x="200" y="350" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif">
+    24-48 Hours
+  </text>
+</svg>

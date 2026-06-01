@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold;
+  }
+  h2 {
+    @apply text-3xl font-bold;
+  }
+  h3 {
+    @apply text-2xl font-semibold;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-200;
+  }
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-800 to-blue-900 text-white shadow-md hover:shadow-lg hover:translate-y-[-2px];
+  }
+  .btn-secondary {
+    @apply bg-white text-blue-800 border-2 border-blue-800 hover:bg-blue-800 hover:text-white;
+  }
+  .btn-accent {
+    @apply bg-gradient-to-r from-red-600 to-red-700 text-white shadow-md hover:shadow-lg;
+  }
+  .btn-small {
+    @apply px-4 py-2 text-sm;
+  }
+  .btn-large {
+    @apply px-8 py-4 text-lg;
+  }
+  .container {
+    @apply max-w-7xl mx-auto px-4;
+  }
+  .card {
+    @apply bg-white border border-gray-200 rounded-lg p-6 shadow-sm;
+  }
+  .card:hover {
+    @apply border-blue-800 shadow-md;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slideInLeft {
+  animation: slideInLeft 0.4s ease-out;
+}
